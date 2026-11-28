@@ -1,0 +1,28 @@
+{
+  "name": "shangzu-puzzle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "balance": "tsx src/engine/headless.ts"
+  },
+  "dependencies": {
+    "pixijs": "7.1.4"
+  },
+  "devDependencies": {
+    "tsx": "4.19.2",
+    "typescript": "5.7.2",
+    "vite": "6.0.7"
+  },
+  "overrides": {
+    "canvas": "npm:empty-npm-package@1.0.0",
+    "gl": "npm:empty-npm-package@1.0.0"
+  },
+  "allowScripts": {
+    "esbuild@0.23.1": true,
+    "esbuild@0.24.2": true
+  }
+}
